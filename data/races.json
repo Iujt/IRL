@@ -2179,11 +2179,156 @@
     "circuitId": "canada",
     "specialRules": "Full Quali",
     "weather": null,
-    "status": "upcoming",
+    "status": "completed",
     "sessions": {
       "feature": {
         "name": "Feature Race",
-        "results": []
+        "results": [
+          {
+            "position": 1,
+            "driverId": "lightning",
+            "teamId": "t3",
+            "time": "56:27.435",
+            "status": "Finished",
+            "gridPosition": 2,
+            "penalties": [],
+            "fastestLap": false
+          },
+          {
+            "position": 2,
+            "driverId": "hommi",
+            "teamId": "t3",
+            "time": "+4.126",
+            "status": "Finished",
+            "gridPosition": 3,
+            "penalties": [],
+            "fastestLap": false
+          },
+          {
+            "position": 3,
+            "driverId": "oskar",
+            "teamId": "t7",
+            "time": "+5.661",
+            "status": "Finished",
+            "gridPosition": 1,
+            "penalties": [],
+            "fastestLap": false
+          },
+          {
+            "position": 4,
+            "driverId": "taou",
+            "teamId": "t8",
+            "time": "+20.353",
+            "status": "Finished",
+            "gridPosition": 7,
+            "penalties": ["+5 Seconds"],
+            "fastestLap": false,
+            "isReserve": true,
+            "pointsEligible": false
+          },
+          {
+            "position": 5,
+            "driverId": "jordan",
+            "teamId": "t11",
+            "time": "+29.801",
+            "status": "Finished",
+            "gridPosition": 10,
+            "penalties": [],
+            "fastestLap": false
+          },
+          {
+            "position": 6,
+            "driverId": "pimentel",
+            "teamId": "t2",
+            "time": "+32.971",
+            "status": "Finished",
+            "gridPosition": 8,
+            "penalties": [],
+            "fastestLap": false
+          },
+          {
+            "position": 7,
+            "driverId": "topuente",
+            "teamId": "t2",
+            "time": "+34.110",
+            "status": "Finished",
+            "gridPosition": 6,
+            "penalties": [],
+            "fastestLap": false
+          },
+          {
+            "position": 8,
+            "driverId": "xeebo",
+            "teamId": "t1",
+            "time": "+32.867",
+            "status": "Finished",
+            "gridPosition": 4,
+            "penalties": ["+5 Seconds"],
+            "fastestLap": false
+          },
+          {
+            "position": 9,
+            "driverId": "tom",
+            "teamId": "t7",
+            "time": "+44.618",
+            "status": "Finished",
+            "gridPosition": 14,
+            "penalties": [],
+            "fastestLap": false
+          },
+          {
+            "position": 10,
+            "driverId": "ashley",
+            "teamId": "t10",
+            "time": "+1:08.479",
+            "status": "Finished",
+            "gridPosition": 9,
+            "penalties": [],
+            "fastestLap": false
+          },
+          {
+            "position": 11,
+            "driverId": "iujt",
+            "teamId": "t5",
+            "time": "+1:00.549",
+            "status": "Finished",
+            "gridPosition": 13,
+            "penalties": ["+10 Seconds"],
+            "fastestLap": false
+          },
+          {
+            "position": 12,
+            "driverId": "daniel",
+            "teamId": "t5",
+            "time": "+1:12.784",
+            "status": "Finished",
+            "gridPosition": 11,
+            "penalties": [],
+            "fastestLap": true
+          },
+          {
+            "position": 13,
+            "driverId": "standingcart",
+            "teamId": "t10",
+            "time": "+1:20.620",
+            "status": "Finished",
+            "gridPosition": 12,
+            "penalties": [],
+            "fastestLap": false
+          },
+          {
+            "position": 14,
+            "driverId": "kaveh",
+            "teamId": "t1",
+            "time": "DNF",
+            "status": "DNF",
+            "gridPosition": 5,
+            "penalties": [],
+            "fastestLap": false,
+            "isReserve": true,
+            "pointsEligible": false
+          }
+        ]
       }
     }
   },
@@ -2200,7 +2345,78 @@
     "sessions": {
       "feature": {
         "name": "Feature Race",
-        "results": []
+        "results": [
+          {
+            "position": 1,
+            "driverId": "topuente",
+            "teamId": "t2",
+            "time": "34:43.188",
+            "status": "Finished",
+            "gridPosition": 2,
+            "penalties": [],
+            "fastestLap": false
+          },
+          {
+            "position": 2,
+            "driverId": "xeebo",
+            "teamId": "t1",
+            "time": "+3.803",
+            "status": "Finished",
+            "gridPosition": 5,
+            "penalties": [],
+            "fastestLap": false
+          },
+          {
+            "position": 3,
+            "driverId": "jordan",
+            "teamId": "t11",
+            "time": "+32.272",
+            "status": "Finished",
+            "gridPosition": 7,
+            "penalties": [],
+            "fastestLap": true
+          },
+          {
+            "position": 4,
+            "driverId": "ashley",
+            "teamId": "t10",
+            "time": "+36.521",
+            "status": "Finished",
+            "gridPosition": 4,
+            "penalties": [],
+            "fastestLap": false
+          },
+          {
+            "position": 5,
+            "driverId": "daniel",
+            "teamId": "t5",
+            "time": "+1:18.435",
+            "status": "Finished",
+            "gridPosition": 5,
+            "penalties": [],
+            "fastestLap": false
+          },
+          {
+            "position": 6,
+            "driverId": "iujt",
+            "teamId": "t5",
+            "time": "+27 years",
+            "status": "Finished",
+            "gridPosition": 6,
+            "penalties": [],
+            "fastestLap": false
+          },
+          {
+            "position": 7,
+            "driverId": "standingcart",
+            "teamId": "t10",
+            "time": "DNF",
+            "status": "DNF",
+            "gridPosition": 3,
+            "penalties": [],
+            "fastestLap": false
+          }
+        ]
       }
     }
   },
