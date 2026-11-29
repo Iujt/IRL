@@ -2341,7 +2341,7 @@
     "circuitId": "mexico",
     "specialRules": null,
     "weather": null,
-    "status": "upcoming",
+    "status": "completed",
     "sessions": {
       "feature": {
         "name": "Feature Race",
