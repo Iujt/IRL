@@ -133,6 +133,20 @@
         "name": "Williams",
         "logoId": "l8",
         "driverIds": ["twiggy","iujt"]
+      },
+      {
+      "seasonId": "s10",
+      "label": "Season 10 (2026)",
+      "year": 2026,
+      "wdc": {
+        "driverId": "hommi",
+        "name": "Hommalingur",
+        "points": 312.5
+      },
+      "wcc": {
+        "name": "Alpine",
+        "logoId": "l3",
+        "driverIds": ["hommi","lightning"]
       }
     }
   ]
