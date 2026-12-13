@@ -128,14 +128,14 @@
         "driverId": "twiggy",
         "name": "Twiggy",
         "points": 163
-      }
       },
       "wcc": {
         "name": "Williams",
         "logoId": "l8",
         "driverIds": ["twiggy","iujt"]
-      },
-      {
+      }
+    },
+    {
       "seasonId": "s10",
       "label": "Season 10 (2026)",
       "year": 2026,
