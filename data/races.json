@@ -2784,7 +2784,7 @@
             "status": "DNF",
             "gridPosition": 12,
             "penalties": [],
-            "fastestLap": false,
+            "fastestLap": false
           },
           {
             "position": 13,
@@ -2794,7 +2794,7 @@
             "status": "DSQ",
             "gridPosition": 5,
             "penalties": [],
-            "fastestLap": false,
+            "fastestLap": false
           }
         ]
       }
