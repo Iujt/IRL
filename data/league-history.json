@@ -9305,24 +9305,21 @@
               "driverId": "standingcart",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": true,
-              "pointsOverride": 12.5
+              "pointsEligible": true
             },
             {
               "position": 2,
               "driverId": "tom",
               "status": "Finished",
               "fastestLap": true,
-              "pointsEligible": true,
-              "pointsOverride": 9.5
+              "pointsEligible": true
             },
             {
               "position": 3,
               "driverId": "daniel",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": true,
-              "pointsOverride": 7.5
+              "pointsEligible": true
             }
           ]
         },
