@@ -14969,8 +14969,7 @@
               "driverId": "tom",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": true,
-              "pointsOverride": 
+              "pointsEligible": true
             }
           ]
         }
