@@ -13,6 +13,13 @@
           "fastestLap": "Tom",
           "results": [
             {
+              "position": 1,
+              "driverId": "poodan",
+              "status": "Finished",
+              "fastestLap": false,
+              "pointsEligible": true
+            },
+            {
               "position": 2,
               "driverId": "iujt",
               "status": "Finished",
@@ -306,323 +313,190 @@
         },
         {
           "round": 5,
-          "circuitId": "",
-          "circuit": "",
-          "fastestLap": "",
+          "circuitId": "azerbaijan",
+          "circuit": "Baku Street Circuit",
+          "fastestLap": "NR",
           "results": [
             {
               "position": 1,
-              "driverId": "iujt",
+              "driverId": "poodan",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 2,
-              "driverId": "iujt",
+              "driverId": "mitch",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 3,
-              "driverId": "iujt",
+              "driverId": "daniel",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 4,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 5,
-              "driverId": "iujt",
+              "driverId": "patrone",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 6,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 7,
-              "driverId": "iujt",
+              "driverId": "walrus",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 8,
-              "driverId": "iujt",
+              "driverId": "craig",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 9,
-              "driverId": "iujt",
+              "driverId": "baz",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 10,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "bxmo",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 11,
               "driverId": "iujt",
-              "status": "Finished",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 12,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "mark",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 13,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "downey",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 14,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "aaron",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 15,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "tom",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 16,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "ellite",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 17,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 18,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 19,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 20,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             }
           ]
         },
         {
           "round": 6,
-          "circuitId": "",
-          "circuit": "",
-          "fastestLap": "",
+          "circuitId": "jeddah",
+          "circuit": "Jeddah Corniche Circuit",
+          "fastestLap": "NR",
           "results": [
             {
               "position": 1,
-              "driverId": "iujt",
+              "driverId": "mitch",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 2,
-              "driverId": "iujt",
+              "driverId": "bxmo",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 3,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 4,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 5,
-              "driverId": "iujt",
+              "driverId": "aaron",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 6,
-              "driverId": "iujt",
+              "driverId": "downey",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 7,
-              "driverId": "iujt",
+              "driverId": "tom",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 8,
-              "driverId": "iujt",
+              "driverId": "patrone",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 9,
-              "driverId": "iujt",
+              "driverId": "roadrunner",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 10,
               "driverId": "iujt",
-              "status": "Finished",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 11,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "craig",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 12,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 13,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 14,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 15,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 16,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 17,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 18,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 19,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 20,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             }
           ]
         },
         {
           "round": 7,
-          "circuitId": "",
-          "circuit": "",
-          "fastestLap": "",
+          "circuitId": "singapore",
+          "circuit": "Marina Bay Street Circuit",
+          "fastestLap": "NR",
           "results": [
             {
-              "position": 1,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
               "position": 2,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 3,
-              "driverId": "iujt",
+              "driverId": "patrone",
               "status": "Finished",
               "fastestLap": false,
               "pointsEligible": false
@@ -636,1001 +510,742 @@
             },
             {
               "position": 5,
-              "driverId": "iujt",
+              "driverId": "tom",
               "status": "Finished",
               "fastestLap": false,
               "pointsEligible": false
             },
             {
               "position": 6,
-              "driverId": "iujt",
+              "driverId": "downey",
               "status": "Finished",
               "fastestLap": false,
               "pointsEligible": false
             },
             {
               "position": 7,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "mitch",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 8,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "genoli",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 9,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "poodan",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 10,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "bxmo",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 11,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "mark",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 12,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "aaron",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 13,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "daniel",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 14,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "roadrunner",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 15,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "craig",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 16,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "baz",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 17,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 18,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 19,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 20,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             }
           ]
         },
         {
           "round": 8,
-          "circuitId": "",
-          "circuit": "",
-          "fastestLap": "",
+          "circuitId": "austin",
+          "circuit": "Circuit of the Americas",
+          "fastestLap": "JPoodan",
           "results": [
             {
               "position": 1,
-              "driverId": "iujt",
+              "driverId": "patrone",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 2,
-              "driverId": "iujt",
+              "driverId": "mitch",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 3,
               "driverId": "iujt",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 4,
-              "driverId": "iujt",
+              "driverId": "genoli",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 5,
-              "driverId": "iujt",
+              "driverId": "aaron",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 6,
-              "driverId": "iujt",
+              "driverId": "daniel",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 7,
-              "driverId": "iujt",
+              "driverId": "poodan",
               "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 8,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "fastestLap": true,
+              "pointsEligible": true
             },
             {
               "position": 9,
-              "driverId": "iujt",
+              "driverId": "mark",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 10,
-              "driverId": "iujt",
+              "driverId": "walrus",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 11,
-              "driverId": "iujt",
+              "driverId": "downey",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 12,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "tom",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 13,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "craig",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 14,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "baz",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 15,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 16,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 17,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 18,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 19,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 20,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             }
           ]
         },
         {
           "round": 9,
-          "circuitId": "",
-          "circuit": "",
-          "fastestLap": "",
+          "circuitId": "imola",
+          "circuit": "Autodromo Enzo e Dino Ferrari",
+          "fastestLap": "Genoli",
           "results": [
             {
               "position": 1,
-              "driverId": "iujt",
+              "driverId": "mitch",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 2,
-              "driverId": "iujt",
+              "driverId": "genoli",
               "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "fastestLap": true,
+              "pointsEligible": true
             },
             {
               "position": 3,
-              "driverId": "iujt",
+              "driverId": "aaron",
               "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "fastestLap": true,
+              "pointsEligible": true
             },
             {
               "position": 4,
-              "driverId": "iujt",
+              "driverId": "walrus",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 5,
-              "driverId": "iujt",
+              "driverId": "mark",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 6,
-              "driverId": "iujt",
+              "driverId": "roadrunner",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 7,
-              "driverId": "iujt",
+              "driverId": "downey",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 8,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "patrone",
+              "status": "DNF",
               "fastestLap": false,
               "pointsEligible": false
             },
             {
               "position": 9,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "poodan",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 10,
               "driverId": "iujt",
-              "status": "Finished",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 11,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "daniel",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 12,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "james",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 13,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "tom",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 14,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "craig",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 15,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "baz",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 16,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 17,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 18,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 19,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 20,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             }
           ]
         },
         {
           "round": 10,
-          "circuitId": "",
-          "circuit": "",
-          "fastestLap": "",
+          "circuitId": "france",
+          "circuit": "Circuit Paul Ricard",
+          "fastestLap": "Genoli",
           "results": [
             {
               "position": 1,
-              "driverId": "iujt",
+              "driverId": "poodan",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 2,
-              "driverId": "iujt",
+              "driverId": "patrone",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 3,
-              "driverId": "iujt",
+              "driverId": "genoli",
               "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "fastestLap": true,
+              "pointsEligible": true
             },
             {
               "position": 4,
-              "driverId": "iujt",
+              "driverId": "mitch",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 5,
-              "driverId": "iujt",
+              "driverId": "daniel",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 6,
               "driverId": "iujt",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 7,
-              "driverId": "iujt",
+              "driverId": "aaron",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 8,
-              "driverId": "iujt",
+              "driverId": "downey",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 9,
-              "driverId": "iujt",
+              "driverId": "james",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 10,
-              "driverId": "iujt",
+              "driverId": "mark",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 11,
-              "driverId": "iujt",
+              "driverId": "craig",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 12,
-              "driverId": "iujt",
+              "driverId": "roadrunner",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 13,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "tom",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 14,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 15,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 16,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 17,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 18,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 19,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 20,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             }
           ]
         },
         {
           "round": 11,
-          "circuitId": "",
-          "circuit": "",
-          "fastestLap": "",
+          "circuitId": "silverstone",
+          "circuit": "Silverstone Circuit",
+          "fastestLap": "shelby",
           "results": [
             {
               "position": 1,
-              "driverId": "iujt",
+              "driverId": "mitch",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 2,
-              "driverId": "iujt",
+              "driverId": "shelby",
               "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "fastestLap": true,
+              "pointsEligible": true
             },
             {
               "position": 3,
-              "driverId": "iujt",
+              "driverId": "daniel",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 4,
               "driverId": "iujt",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 5,
-              "driverId": "iujt",
+              "driverId": "patrone",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 6,
-              "driverId": "iujt",
+              "driverId": "james",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 7,
-              "driverId": "iujt",
+              "driverId": "mark",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 8,
-              "driverId": "iujt",
+              "driverId": "poodan",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 9,
-              "driverId": "iujt",
+              "driverId": "craig",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 10,
-              "driverId": "iujt",
+              "driverId": "walrus",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 11,
-              "driverId": "iujt",
+              "driverId": "gjacko",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 12,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "genoli",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 13,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "aaron",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 14,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "tom",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 15,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "roadrunner",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 16,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "leec",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 17,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 18,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 19,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 20,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             }
           ]
         },
         {
           "round": 12,
-          "circuitId": "",
-          "circuit": "",
-          "fastestLap": "",
+          "circuitId": "austria",
+          "circuit": "Red Bull Ring",
+          "fastestLap": "El Patrone",
           "results": [
             {
               "position": 1,
-              "driverId": "iujt",
+              "driverId": "genoli",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 2,
-              "driverId": "iujt",
+              "driverId": "dom",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 3,
-              "driverId": "iujt",
+              "driverId": "mark",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 4,
-              "driverId": "iujt",
+              "driverId": "craig",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 5,
               "driverId": "iujt",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 6,
-              "driverId": "iujt",
+              "driverId": "walrus",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 7,
-              "driverId": "iujt",
+              "driverId": "james",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 8,
-              "driverId": "iujt",
+              "driverId": "patrone",
               "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "fastestLap": true,
+              "pointsEligible": true
             },
             {
               "position": 9,
-              "driverId": "iujt",
+              "driverId": "leec",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 10,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "mitch",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 11,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "poodan",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 12,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "downey",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 13,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "aaron",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 14,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "daniel",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 15,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "tom",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 16,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "baz",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 17,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 18,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 19,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 20,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             }
           ]
         },
         {
           "round": 13,
-          "circuitId": "",
-          "circuit": "",
-          "fastestLap": "",
+          "circuitId": "hungary",
+          "circuit": "The Hungaroring",
+          "fastestLap": "Tom",
           "results": [
             {
               "position": 1,
-              "driverId": "iujt",
+              "driverId": "genoli",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 2,
-              "driverId": "iujt",
+              "driverId": "patrone",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 3,
-              "driverId": "iujt",
+              "driverId": "james",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 4,
-              "driverId": "iujt",
+              "driverId": "shelby",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 5,
-              "driverId": "iujt",
+              "driverId": "mitch",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 6,
-              "driverId": "iujt",
+              "driverId": "aaron",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 7,
-              "driverId": "iujt",
+              "driverId": "gjacko",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 8,
-              "driverId": "iujt",
+              "driverId": "tom",
               "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "fastestLap": true,
+              "pointsEligible": true
             },
             {
               "position": 9,
               "driverId": "iujt",
-              "status": "Finished",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 10,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "poodan",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 11,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "bxmo",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 12,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "downey",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 13,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "craig",
+              "status": "DNF",
               "fastestLap": false,
               "pointsEligible": false
             },
             {
               "position": 14,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 15,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 16,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 17,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 18,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 19,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 20,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "dom",
+              "status": "DNF",
               "fastestLap": false,
               "pointsEligible": false
             }
@@ -1638,1037 +1253,715 @@
         },
         {
           "round": 14,
-          "circuitId": "",
-          "circuit": "",
-          "fastestLap": "",
+          "circuitId": "spa",
+          "circuit": "Circuit de Spa Francorchamps",
+          "fastestLap": "Genoli",
           "results": [
             {
               "position": 1,
-              "driverId": "iujt",
+              "driverId": "mitch",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 2,
-              "driverId": "iujt",
+              "driverId": "patrone",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 3,
-              "driverId": "iujt",
+              "driverId": "james",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 4,
-              "driverId": "iujt",
+              "driverId": "walrus",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 5,
               "driverId": "iujt",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 6,
-              "driverId": "iujt",
+              "driverId": "bxmo",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 7,
-              "driverId": "iujt",
+              "driverId": "tom",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 8,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "driverId": "genoli",
+              "status": "DNF",
+              "fastestLap": true,
+              "pointsEligible": true
             },
             {
               "position": 9,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "downey",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 10,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "aaron",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 11,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "roadrunner",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 12,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "craig",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 13,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "baz",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 14,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 15,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 16,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 17,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 18,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 19,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 20,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             }
           ]
         },
         {
           "round": 15,
-          "circuitId": "",
-          "circuit": "",
-          "fastestLap": "",
+          "circuitId": "monza",
+          "circuit": "Autodromo Internazionale Monza",
+          "fastestLap": "BXMO",
           "results": [
             {
               "position": 1,
-              "driverId": "iujt",
+              "driverId": "mitch",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 2,
-              "driverId": "iujt",
+              "driverId": "genoli",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 3,
               "driverId": "iujt",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 4,
-              "driverId": "iujt",
+              "driverId": "mark",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 5,
-              "driverId": "iujt",
+              "driverId": "walrus",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 6,
-              "driverId": "iujt",
+              "driverId": "roadrunner",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 7,
-              "driverId": "iujt",
+              "driverId": "patrone",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 8,
-              "driverId": "iujt",
+              "driverId": "bxmo",
               "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "fastestLap": true,
+              "pointsEligible": true
             },
             {
               "position": 9,
-              "driverId": "iujt",
+              "driverId": "james",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 10,
-              "driverId": "iujt",
+              "driverId": "craig",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 11,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "downey",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 12,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "gjacko",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 13,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "tom",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 14,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "baz",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 15,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 16,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 17,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 18,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 19,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 20,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             }
           ]
         },
         {
           "round": 16,
-          "circuitId": "",
-          "circuit": "",
-          "fastestLap": "",
+          "circuitId": "zandvoort",
+          "circuit": "Circuit Zandvoort",
+          "fastestLap": "Genoli",
           "results": [
             {
               "position": 1,
-              "driverId": "iujt",
+              "driverId": "shelby",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 2,
-              "driverId": "iujt",
+              "driverId": "gjacko",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 3,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "patrone",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 4,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "genoli",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 5,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "bxmo",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 6,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "james",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 7,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "tom",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 8,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "roadrunner",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 9,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "craig",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 10,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 11,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 12,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 13,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 14,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 15,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 16,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 17,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 18,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 19,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 20,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             }
           ]
         },
         {
           "round": 17,
-          "circuitId": "",
-          "circuit": "",
-          "fastestLap": "",
+          "circuitId": "canada",
+          "circuit": "Circuit Gilles Villenueve",
+          "fastestLap": "Shelby",
           "results": [
             {
               "position": 1,
-              "driverId": "iujt",
+              "driverId": "pigeon",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 2,
-              "driverId": "iujt",
+              "driverId": "mitch",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 3,
-              "driverId": "iujt",
+              "driverId": "mark",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 4,
-              "driverId": "iujt",
+              "driverId": "downey",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 5,
-              "driverId": "iujt",
+              "driverId": "shelby",
               "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "fastestLap": true,
+              "pointsEligible": true
             },
             {
               "position": 6,
-              "driverId": "iujt",
+              "driverId": "bxmo",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 7,
-              "driverId": "iujt",
+              "driverId": "gjacko",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 8,
-              "driverId": "iujt",
+              "driverId": "craig",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 9,
-              "driverId": "iujt",
+              "driverId": "james",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 10,
-              "driverId": "iujt",
+              "driverId": "tom",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 11,
-              "driverId": "iujt",
+              "driverId": "patrone",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 12,
               "driverId": "iujt",
-              "status": "Finished",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 13,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "aaron",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 14,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "roadrunner",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 15,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 16,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 17,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 18,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 19,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 20,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             }
           ]
         },
         {
           "round": 18,
-          "circuitId": "",
-          "circuit": "",
-          "fastestLap": "",
+          "circuitId": "mexico",
+          "circuit": "Autodromo Hermanos Rodriguez",
+          "fastestLap": "Shelby",
           "results": [
             {
               "position": 1,
-              "driverId": "iujt",
+              "driverId": "shelby",
               "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "fastestLap": true,
+              "pointsEligible": true
             },
             {
               "position": 2,
-              "driverId": "iujt",
+              "driverId": "patrone",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 3,
-              "driverId": "iujt",
+              "driverId": "mitch",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 4,
-              "driverId": "iujt",
+              "driverId": "downey",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 5,
-              "driverId": "iujt",
+              "driverId": "bsxmo",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 6,
-              "driverId": "iujt",
+              "driverId": "pigeon",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 7,
-              "driverId": "iujt",
+              "driverId": "gjacko",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 8,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "genoli",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 9,
               "driverId": "iujt",
-              "status": "Finished",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 10,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "daniel",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 11,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "james",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 12,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "tom",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 13,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "roadrunner",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 14,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "craig",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 15,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "leec",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 16,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "baz",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 17,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 18,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 19,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 20,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             }
           ]
         },
         {
           "round": 19,
-          "circuitId": "",
-          "circuit": "",
-          "fastestLap": "",
+          "circuitId": "interlagos",
+          "circuit": "Autodromo Jose Carlos Pace",
+          "fastestLap": "Mitch",
           "results": [
             {
               "position": 1,
-              "driverId": "iujt",
+              "driverId": "patrone",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 2,
-              "driverId": "iujt",
+              "driverId": "pigeon",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 3,
-              "driverId": "iujt",
+              "driverId": "genoli",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 4,
-              "driverId": "iujt",
+              "driverId": "james",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 5,
-              "driverId": "iujt",
+              "driverId": "mitch",
               "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "fastestLap": true,
+              "pointsEligible": true
             },
             {
               "position": 6,
-              "driverId": "iujt",
+              "driverId": "bxmo",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 7,
-              "driverId": "iujt",
+              "driverId": "downey",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 8,
-              "driverId": "iujt",
+              "driverId": "mark",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 9,
               "driverId": "iujt",
-              "status": "Finished",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 10,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "aaron",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 11,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "gjacko",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 12,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "tom",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 13,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "roadrunner",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 14,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "craig",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 15,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 16,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 17,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 18,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 19,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 20,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             }
           ]
         },
         {
           "round": 20,
-          "circuitId": "",
-          "circuit": "",
-          "fastestLap": "",
+          "circuitId": "suzuka",
+          "circuit": "Suzuka Circuit",
+          "fastestLap": "Dom",
           "results": [
             {
               "position": 1,
-              "driverId": "iujt",
+              "driverId": "mitch",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 2,
-              "driverId": "iujt",
+              "driverId": "genoli",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 3,
-              "driverId": "iujt",
+              "driverId": "pigeon",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 4,
-              "driverId": "iujt",
+              "driverId": "gjacko",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 5,
-              "driverId": "iujt",
+              "driverId": "roadrunner",
               "status": "Finished",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 6,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "patrone",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 7,
               "driverId": "iujt",
-              "status": "Finished",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 8,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "shelby",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 9,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "downey",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 10,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "aaron",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 11,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "james",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 12,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "tom",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 13,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "craig",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             },
             {
               "position": 14,
-              "driverId": "iujt",
-              "status": "Finished",
+              "driverId": "dom",
+              "status": "DNF",
               "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 15,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 16,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 17,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 18,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 19,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
-            },
-            {
-              "position": 20,
-              "driverId": "iujt",
-              "status": "Finished",
-              "fastestLap": false,
-              "pointsEligible": false
+              "pointsEligible": true
             }
           ]
         }
